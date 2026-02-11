@@ -86,4 +86,4 @@ This project is created for beginners to practice:
 
 ## Author
 
-ChidiralaLakshmiSai
+Chidirala Lakshmi Sai
